@@ -2,16 +2,5 @@
 !/.gitignore
 !/README.md
 !/icons/
-/icons/*
-!/icons/com.tencent.mm.png
-!/icons/com.alibaba.android.rimet.png
-!/icons/com.tencent.docs.png
-!/icons/com.android.mms.png
-!/icons/com.vivo.email.png
-!/icons/com.android.contacts.png
-!/icons/com.bbk.calendar.png
-!/icons/com.sankuai.meituan.png
-!/icons/com.xunmeng.pinduoduo.png
-!/icons/com.xingin.xhs.png
-!/icons/tv.danmaku.bili.png
+!/icons/*.png
 !/quiet-relay/
