@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-labelledby="t">
+<title id="t">Quiet Relay — passing a signal between two devices</title>
+<rect width="108" height="108" rx="26" fill="#173732"/>
+<g fill="none" stroke-width="5.5" stroke-linecap="round">
+<path d="M32 56v-7a10 10 0 0 1 10-10h8a10 10 0 0 1 10 10" stroke="#A8DFD0"/>
+<path d="M76 52v7a10 10 0 0 1-10 10h-8a10 10 0 0 1-10-10" stroke="#E6F7EE"/>
+</g>
+<circle cx="54" cy="54" r="5" fill="#CFF78D"/>
+</svg>

@@ -2,6 +2,10 @@
 
 用于 GotMsg / Bark 通知外观的通用应用图标归档。每个 PNG 按 Android 通知的来源包名命名；图标代表应用，不是联系人头像。
 
+## Quiet Relay Android
+
+通知转发应用：[下载 APK](https://github.com/magical-messi10/self-icons/releases) · [源码与构建说明](quiet-relay/)。
+
 ## 图标目录
 
 | 分类 | 应用 | 图标文件 |
@@ -24,7 +28,7 @@
 2. GotMsg 会按 `前缀 + Android 包名 + .png` 拼成图标地址。比如，若前缀是 `https://example.com/icons/`，微信图标地址就是 `https://example.com/icons/com.tencent.mm.png`。这个域名仅为示例。
 3. 接收设备应能直接打开拼接后的 PNG，而不是仓库文件预览页；用一条无敏感信息的新通知确认外观。
 
-**本仓库为私有归档。** GitHub 私有仓库的 Raw 链接需要授权，不能直接作为 Bark / GotMsg 匿名加载的图片源。不要将 PAT 等访问凭据拼进 URL。若要让设备加载图标，可另外选择信任的 HTTPS 图片托管，仅提供需要的通用图标；无需将本仓库公开。
+若将仓库设为私有，GitHub 的 Raw 链接需要授权，不能直接作为 Bark / GotMsg 匿名加载的图片源。不要将 PAT 等访问凭据拼进 URL。若要让设备加载图标，可另外选择信任的 HTTPS 图片托管，仅提供需要的通用图标；无需将本仓库公开。
 
 ## 隐私与版权
 
